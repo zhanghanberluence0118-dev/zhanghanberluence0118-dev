@@ -24,7 +24,7 @@
 
 | 项目 | 角色与定位 | 核心技术 / 亮点 | 链接 |
 | :--- | :--- | :--- | :--- |
-| **WindUp** | 像素游戏人物 AI 建模平台 · **Benchmark 与 Rubric 建设负责人** | 主导像素角色建模 Benchmark 与多维度 Rubric 评分体系，结合 Blender / Figma 梳理资产检视与 Bad Case 归因管线 | *In Progress* |
+| **WindUp** | 像素游戏人物 AI 建模平台 · **Benchmark 与 Rubric 建设负责人** | 主导像素角色建模 Benchmark 与多维度 Rubric 评分体系，结合 Blender / Figma 梳理资产检视与 Bad Case 归因管线 | [Repo](https://github.com/1024XEngineer/Windup) |
 | **群学致知 (`qunxue`)** | 社会学垂类大模型与研究智能体平台（挑战杯揭榜挂帅） | QLoRA 垂类微调部署、Figma 原型梳理、研究 Agent 工作台与证据链核验 | [Repo](https://github.com/zhanghanberluence0118-dev/qunxue) · [Live](https://qunxue.xyz) |
 | **Vedia** | 面向 AI 短剧制作的本地剪辑骨架 | Rust (2024 edition) + FFmpeg + 本地 Web 时间线预览与导出 | [Repo](https://github.com/zhanghanberluence0118-dev/Vedia) |
 | **InkPaw (`contest-detective`)** | 面向开发者与大学生的赛事检索与个性化推荐平台 | 基于 GitHub 画像的个性化推荐、深度检索与原文信息核验 | [Repo](https://github.com/zhanghanberluence0118-dev/contest-detective) · [Live](https://inkpaw.windup.xin) |
